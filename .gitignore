@@ -1,4 +1,5 @@
 # Custom
+*sync-conflict*
 *.AppImage
 
 # ignore vscode
